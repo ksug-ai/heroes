@@ -226,5 +226,137 @@
     "linkedin": "spa-raj",
     "website": "https://lnkd.in/p/g_9GhWRY",
     "avatar": "/avatars/SparshRaj.png"
+  },
+  {
+    "name": "Dhananjay Dewangan",
+    "certs": [
+      "KSUG.AI Community Hero"
+    ],
+    "city": "Pune",
+    "country": "India",
+    "date": "2026-12-27",
+    "linkedin": "dhananjay-dewangan-236796268",
+    "website": "https://ksug.ai/heroes",
+    "avatar": "/avatars/DhananjayDewangan.png"
+  },
+  {
+    "name": "Jayachandra Reddy Majjiga",
+    "certs": [
+      "KSUG.AI Community Hero"
+    ],
+    "city": "Bengaluru",
+    "country": "India",
+    "date": "2026-12-27",
+    "linkedin": "jayachandrareddy-majjiga",
+    "website": "https://ksug.ai/heroes",
+    "avatar": "/avatars/JayachandraReddyMajjiga.png"
+  },
+  {
+    "name": "Gayathri Vishnubhotla",
+    "certs": [
+      "KSUG.AI Community Hero"
+    ],
+    "city": "Hyderabad",
+    "country": "India",
+    "date": "2026-12-27",
+    "linkedin": "gayathri-vishnubhotla",
+    "website": "https://ksug.ai/heroes",
+    "avatar": "/avatars/GayathriVishnubhotla.png"
+  },
+  {
+    "name": "Md Mehedi Hasan Asif",
+    "certs": [
+      "KSUG.AI Community Hero"
+    ],
+    "city": "Chattogram",
+    "country": "Bangladesh",
+    "date": "2026-12-27",
+    "linkedin": "mehediasif0001",
+    "website": "https://ksug.ai/heroes",
+    "avatar": "/avatars/MdMehediHasanAsif.png"
+  },
+  {
+    "name": "Nilos Psathas",
+    "certs": [
+      "KSUG.AI Community Hero"
+    ],
+    "city": "Volos",
+    "country": "Greece",
+    "date": "2026-12-27",
+    "linkedin": "nilos-psathas",
+    "website": "https://ksug.ai/heroes",
+    "avatar": "/avatars/NilosPsathas.png"
+  },
+  {
+    "name": "Muhammad Faizan Shabbir",
+    "certs": [
+      "KSUG.AI Community Hero"
+    ],
+    "city": "Islamabad",
+    "country": "Pakistan",
+    "date": "2026-12-27",
+    "linkedin": "m-faizan-shabbir",
+    "website": "https://ksug.ai/heroes",
+    "avatar": "/avatars/MuhammadFaizanShabbir.png"
+  },
+  {
+    "name": "Francia Rasolomampionona",
+    "certs": [
+      "KSUG.AI Community Hero"
+    ],
+    "city": "Antananarivo",
+    "country": "Madagascar",
+    "date": "2026-12-27",
+    "linkedin": "francia-rasolomampionona",
+    "website": "https://ksug.ai/heroes",
+    "avatar": "/avatars/FranciaRasolomampionona.png"
+  },
+  {
+    "name": "Donghee Kim",
+    "certs": [
+      "KSUG.AI Community Hero"
+    ],
+    "city": "Seoul",
+    "country": "South Korea",
+    "date": "2026-12-27",
+    "linkedin": "donghee-kim-478a27297",
+    "website": "https://ksug.ai/heroes",
+    "avatar": "/avatars/DongheeKim.png"
+  },
+  {
+    "name": "Rohit Dalal",
+    "certs": [
+      "KSUG.AI Community Hero"
+    ],
+    "city": "Chennai",
+    "country": "India",
+    "date": "2026-12-27",
+    "linkedin": "rohit-ravirao-dalal",
+    "website": "https://ksug.ai/heroes",
+    "avatar": "/avatars/RohitDalal.png"
+  },
+  {
+    "name": "Gitesh Ghure",
+    "certs": [
+      "KSUG.AI Community Hero"
+    ],
+    "city": "Pune",
+    "country": "India",
+    "date": "2026-12-27",
+    "linkedin": "giteshghure",
+    "website": "https://ksug.ai/heroes",
+    "avatar": "/avatars/GiteshGhure.png"
+  },
+  {
+    "name": "Mauro Gonçalves",
+    "certs": [
+      "KSUG.AI Community Hero"
+    ],
+    "city": "Vila do Conde",
+    "country": "Portugal",
+    "date": "2026-12-27",
+    "linkedin": "mauro-gonçalves-71b31521",
+    "website": "https://ksug.ai/heroes",
+    "avatar": "/avatars/MauroGoncalves.png"
   }
 ]
