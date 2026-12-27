@@ -216,18 +216,6 @@
     "avatar": "/avatars/VitaliiKostiukov.png"
   },
   {
-    "name": "Sparsh Raj",
-    "certs": [
-      "KSUG.AI Community Hero"
-    ],
-    "city": "Bengaluru",
-    "country": "India",
-    "date": "2026-12-26",
-    "linkedin": "spa-raj",
-    "website": "https://lnkd.in/p/g_9GhWRY",
-    "avatar": "/avatars/SparshRaj.png"
-  },
-  {
     "name": "Dhananjay Dewangan",
     "certs": [
       "KSUG.AI Community Hero"
@@ -274,6 +262,18 @@
     "linkedin": "m-faizan-shabbir",
     "website": "https://ksug.ai/heroes",
     "avatar": "/avatars/MuhammadFaizanShabbir.png"
+  },
+  {
+    "name": "Danny Chan",
+    "certs": [
+      "KSUG.AI Community Hero"
+    ],
+    "city": "Hong Kong",
+    "country": "China",
+    "date": "2026-12-27",
+    "linkedin": "danny-code",
+    "website": "https://ksug.ai/heroes",
+    "avatar": "/avatars/DannyChan.png"
   },
   {
     "name": "Francia Rasolomampionona",
@@ -358,5 +358,17 @@
     "linkedin": "mehediasif0001",
     "website": "https://ksug.ai/heroes",
     "avatar": "/avatars/MdMehediHasanAsif.png"
+  },
+  {
+    "name": "Sparsh Raj",
+    "certs": [
+      "KSUG.AI Community Hero"
+    ],
+    "city": "Bengaluru",
+    "country": "India",
+    "date": "2026-12-26",
+    "linkedin": "spa-raj",
+    "website": "https://lnkd.in/p/g_9GhWRY",
+    "avatar": "/avatars/SparshRaj.png"
   }
 ]
