@@ -252,30 +252,6 @@
     "avatar": "/avatars/JayachandraReddyMajjiga.png"
   },
   {
-    "name": "Gayathri Vishnubhotla",
-    "certs": [
-      "KSUG.AI Community Hero"
-    ],
-    "city": "Hyderabad",
-    "country": "India",
-    "date": "2026-12-27",
-    "linkedin": "gayathri-vishnubhotla",
-    "website": "https://ksug.ai/heroes",
-    "avatar": "/avatars/GayathriVishnubhotla.png"
-  },
-  {
-    "name": "Md Mehedi Hasan Asif",
-    "certs": [
-      "KSUG.AI Community Hero"
-    ],
-    "city": "Chattogram",
-    "country": "Bangladesh",
-    "date": "2026-12-27",
-    "linkedin": "mehediasif0001",
-    "website": "https://ksug.ai/heroes",
-    "avatar": "/avatars/MdMehediHasanAsif.png"
-  },
-  {
     "name": "Nilos Psathas",
     "certs": [
       "KSUG.AI Community Hero"
@@ -358,5 +334,29 @@
     "linkedin": "mauro-gonçalves-71b31521",
     "website": "https://ksug.ai/heroes",
     "avatar": "/avatars/MauroGoncalves.png"
+  },
+  {
+    "name": "Gayathri Vishnubhotla",
+    "certs": [
+      "KSUG.AI Community Hero"
+    ],
+    "city": "Hyderabad",
+    "country": "India",
+    "date": "2026-12-27",
+    "linkedin": "gayathri-vishnubhotla",
+    "website": "https://ksug.ai/heroes",
+    "avatar": "/avatars/GayathriVishnubhotla.png"
+  },
+  {
+    "name": "Md Mehedi Hasan Asif",
+    "certs": [
+      "KSUG.AI Community Hero"
+    ],
+    "city": "Chattogram",
+    "country": "Bangladesh",
+    "date": "2026-12-27",
+    "linkedin": "mehediasif0001",
+    "website": "https://ksug.ai/heroes",
+    "avatar": "/avatars/MdMehediHasanAsif.png"
   }
 ]
