@@ -370,5 +370,89 @@
     "linkedin": "spa-raj",
     "website": "https://lnkd.in/p/g_9GhWRY",
     "avatar": "/avatars/SparshRaj.png"
+  },
+  {
+    "name": "Bibek Rawat",
+    "certs": [
+      "KSUG.AI Community Hero"
+    ],
+    "city": "Kathmandu",
+    "country": "Nepal",
+    "date": "2026-12-28",
+    "linkedin": "bibek-rawat-225650200",
+    "website": "https://ksug.ai/heroes",
+    "avatar": "/avatars/BibekRawat.png"
+  },
+  {
+    "name": "Bishal Shrestha",
+    "certs": [
+      "KSUG.AI Community Hero"
+    ],
+    "city": "Kathmandu",
+    "country": "Nepal",
+    "date": "2026-12-28",
+    "linkedin": "bishal-shrestha-456887287",
+    "website": "https://ksug.ai/heroes",
+    "avatar": "/avatars/BishalShrestha.png"
+  },
+  {
+    "name": "Joydeep Sarangi",
+    "certs": [
+      "KSUG.AI Community Hero"
+    ],
+    "city": "Mumbai",
+    "country": "India",
+    "date": "2026-12-28",
+    "linkedin": "joydeepsarangi",
+    "website": "https://ksug.ai/heroes",
+    "avatar": "/avatars/default-avatar.png"
+  },
+  {
+    "name": "Subhamay Paul",
+    "certs": [
+      "KSUG.AI Community Hero"
+    ],
+    "city": "Bengaluru",
+    "country": "India",
+    "date": "2026-12-28",
+    "linkedin": "subhamaypaul",
+    "website": "https://ksug.ai/heroes",
+    "avatar": "/avatars/SubhamayPaul.png"
+  },
+  {
+    "name": "Ahmed Ali",
+    "certs": [
+      "KSUG.AI Community Hero"
+    ],
+    "city": "Riyadh",
+    "country": "Saudi Arabia",
+    "date": "2026-12-28",
+    "linkedin": "ahmed-ali-0217ba1b2",
+    "website": "https://ksug.ai/heroes",
+    "avatar": "/avatars/AhmedAli.png"
+  },
+  {
+    "name": "Edmond Oyoh",
+    "certs": [
+      "KSUG.AI Community Hero"
+    ],
+    "city": "Lagos",
+    "country": "Nigeria",
+    "date": "2026-12-28",
+    "linkedin": "edmondoyoh",
+    "website": "https://ksug.ai/heroes",
+    "avatar": "/avatars/EdmondOyoh.png"
+  },
+  {
+    "name": "Aml Mohamed",
+    "certs": [
+      "KSUG.AI Community Hero"
+    ],
+    "city": "Cairo",
+    "country": "Egypt",
+    "date": "2026-12-28",
+    "linkedin": "aml-mohamed2",
+    "website": "https://ksug.ai/heroes",
+    "avatar": "/avatars/AmlMohamed.png"
   }
 ]
